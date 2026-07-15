@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dice game</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="box">
+        <h1></h1>
+        <div class="dice-section">
+          <div id="dice-one">
+            <i id="icon-one" class="fa-solid fa-dice-one"></i>
+          </div>
+          <div id="dice-two">
+            <i id="icon-two" class="fa-solid fa-dice-six"></i>
+          </div>
+        </div>
+        <button>Roll Dice</button>
+      </div>
+
+     <div class="game-data">
+    <div class="card">
+        <h3>🏆 Wins</h3>
+        <h1 id="wins">0</h1>
+    </div>
+
+    <div class="card">
+        <h3>❌ Losses</h3>
+        <h1 id="losses">0</h1>
+    </div>
+
+    <div class="card">
+        <h3>🎲 Rolls</h3>
+        <h1 id="rolls">0</h1>
+    </div>
+</div>
+
+    <div></div>
+    <script src="main.js"></script>
+  </body>
+</html>
